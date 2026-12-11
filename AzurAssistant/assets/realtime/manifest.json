@@ -26,9 +26,9 @@
       "Sha256": "BD9D74E961B5AF39B393A5FD1DB49BFA4E247321D4D7D0421EEC4AB4E57689A0",
       "Threshold": 0.85,
       "Search": {
-        "X": 1650,
+        "X": 1590,
         "Y": 20,
-        "Width": 130,
+        "Width": 190,
         "Height": 55
       },
       "Source": "蓝色星原：旅谣 · 游戏界面",
@@ -547,9 +547,9 @@
         "Height": 23
       },
       "Search": {
-        "X": 1668,
+        "X": 1610,
         "Y": 25,
-        "Width": 100,
+        "Width": 158,
         "Height": 40
       }
     },
@@ -747,9 +747,9 @@
         "Height": 23
       },
       "Search": {
-        "X": 1668,
+        "X": 1610,
         "Y": 25,
-        "Width": 100,
+        "Width": 158,
         "Height": 40
       }
     },
